@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2026-12-14T20:35:53Z</dc:date>
+		<meta property="dcterms:modified">2026-12-14T20:35:53Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -56,14 +56,14 @@
 		<meta property="schema:genre">Travel</meta>
 		<meta property="schema:abstract">Nancy Prince, a free Black woman from Boston, narrates her experiences traveling and living in Tsarist Russia, post-emancipation Jamaica, and the United States.</meta>
 		<dc:description>
-			&lt;p&gt;In this remarkable 1850 autobiography, &lt;a href="https://standardebooks.org/ebooks/nancy-prince"&gt;Mrs. Nancy Prince&lt;/a&gt; records her journey from her native Boston to the Russian Imperial Court, and thence to missionary work in Jamaica and abolitionist advocacy in the United States. While in Russia, her narrative offers a firsthand eyewitness account of life in St. Petersburg, including the 1824 St. Petersburg flood and the Decembrist Revolt. During her missionary trips to Jamaica, she paints a vivid picture of the island’s post-emancipation culture and political situation. Finally, her return voyage to the United States provides a harrowing look at the perils of sea travel, especially for a free Black woman facing the constant threat of enslavement along the Southern coast.&lt;/p&gt;
-			&lt;p&gt;Self-published in her own unvarnished style, this book captures Mrs. Prince’s personal observations of the mid-nineteenth-century world. Her distinct voice shines through, revealing a driven, enterprising woman who drew deep strength from her religious faith as she navigated a life constantly on the move.&lt;/p&gt;
+			&lt;p&gt;In this remarkable 1850 autobiography, free Black woman &lt;a href="https://standardebooks.org/ebooks/nancy-prince"&gt;Nancy Prince&lt;/a&gt; records her journey from her native Boston to the Russian Imperial Court, and thence to missionary work in Jamaica and abolitionist advocacy in the United States. While in Russia, her narrative offers an eyewitness account of life in St. Petersburg, including the 1824 St. Petersburg flood and the Decembrist Revolt. During her missionary trips to Jamaica, she paints a vivid picture of the island’s post-emancipation culture and political situation. Finally, her return voyage to the United States give a harrowing glimpse of the perils of sea travel, especially for a Black woman facing the constant threat of enslavement along the Southern coast.&lt;/p&gt;
+			&lt;p&gt;Self-published in her own unvarnished style, this book captures Mrs. Prince’s personal observations of the mid-nineteenth-century world. Her distinct voice shines through, revealing a driven, enterprising woman who draws deep strength from her religious faith as she navigates a life constantly on the move.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/63579</dc:source>
 		<dc:source>https://archive.org/details/anarrativelifea03pringoog</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">17893</meta>
+		<meta property="schema:educationalLevel">66.07</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince" refines="#vcs-repository" rel="schema:codeRepository"/>
@@ -94,6 +94,10 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
+		<dc:contributor id="producer-2">Robin Whittleton</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Whittleton, Robin</meta>
+		<link href="https://www.robinwhittleton.com/" refines="#producer-2" rel="schema:url"/>
+		<meta property="role" refines="#producer-2" scheme="marc:relators">pfr</meta>
 	</metadata>
 	<manifest>
 		<item href="css/core.css" id="core.css" media-type="text/css"/>
